@@ -1,4 +1,4 @@
-## Mock Up
+## Mock Up for Iphone 14
 
 ![mockupfinished](https://user-images.githubusercontent.com/106542048/213583055-d9fcf1be-a9a3-43e0-a40a-b2c2b4ea6fe8.png)
 
