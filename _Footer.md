@@ -1,1 +1,1 @@
-# Work done by: Berna, Belula, Camilla, Zipeng & Ali.
+Work done by: Berna, Belula, Camilla, Zipeng & Ali.
